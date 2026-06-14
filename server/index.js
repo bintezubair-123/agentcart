@@ -67,7 +67,7 @@ mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/agentcart
       res.json({ status: 'ok', timestamp: new Date().toISOString() });
     });
 
-    app.listen(PORT, () => {
+    app.listen(PORT,"0.0.0.0", () => {
       console.log(`AgentCart server running on http://localhost:${PORT}`);
     });
   })
